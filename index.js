@@ -10,7 +10,7 @@ document.querySelector("#btnGenerar").addEventListener("click", function(){
     let sobreMi = document.querySelector("#sobreMi").value;
     let foto = document.querySelector("#fotoUrl").value;
     let color = document.querySelector("#accentColor").value;
-
+    
     let skHtml = document.querySelector("#skHtml").checked;
     let skCss = document.querySelector("#skCss").checked;
     let skJs = document.querySelector("#skJs").checked;
